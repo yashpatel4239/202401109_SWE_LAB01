@@ -26,7 +26,7 @@ bool isValid(string s) {
         }
     }
 
-    return true;
+    return st.empty(); // return true if empty else return false;
 }
 
 int main() {
